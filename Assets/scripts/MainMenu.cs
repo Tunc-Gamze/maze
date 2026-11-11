@@ -39,13 +39,20 @@ namespace RunnerGame
                         if (progress.IsUnlocked(selected)) SceneNavigator.Play(selected);
                     }).interactable = unlocked;
                 }
-                UIFactory.Label(card, "Bölüm listesini kaydırarak diğer bölümleri görebilirsiniz.\nMobil: telefonu eğ  •  Bilgisayar: WASD / ok tuşları", 22, 50f);
+                UIFactory.Label(card, "Bölüm listesini kaydırarak diğer bölümleri görebilirsiniz.\n" +
+                    (Application.isMobilePlatform ? "Topu yönlendirmek için telefonu eğ." : "WASD / ok tuşları ile hareket et."), 22, 50f);
             }
             catch (Exception error)
             {
                 Debug.LogException(error, this);
                 UIFactory.Label(card, "Bölüm ayarları eksik: " + error.Message, 22, 100f);
             }
+        }
+
+        // Android back button/gesture arrives as Escape: leave the app from the main menu.
+        private void Update()
+        {
+            if (Input.GetKeyDown(KeyCode.Escape)) Application.Quit();
         }
     }
 }

@@ -115,3 +115,188 @@ MonoBehaviour:
       spawnInterval: 5
       lifetime: 26
       warningSeconds: 5
+
+  - id: maze-v2-stone
+    title: Taş Koridorlar
+    source: 1
+    map: {fileID: 0}
+    generation:
+      generatorVersion: 1
+      width: 17
+      height: 13
+      seed: 9263
+      coinCount: 10
+      extraConnections: 2
+    coins:
+      mode: 0
+  - id: maze-v2-winding
+    title: Dolambaç
+    source: 1
+    map: {fileID: 0}
+    generation:
+      generatorVersion: 1
+      width: 17
+      height: 15
+      seed: 10218
+      coinCount: 12
+      extraConnections: 1
+    coins:
+      mode: 0
+  - id: timed-v2-rain
+    title: Altın Yağmuru
+    source: 1
+    map: {fileID: 0}
+    generation:
+      generatorVersion: 1
+      width: 15
+      height: 13
+      seed: 11555
+      coinCount: 14
+      extraConnections: 2
+    coins:
+      mode: 1
+      seed: 8903
+      totalCoins: 12
+      maxActive: 3
+      initialDelay: 2
+      spawnInterval: 6
+      lifetime: 28
+      warningSeconds: 5
+  - id: maze-v2-shadow
+    title: Gölge Geçidi
+    source: 1
+    map: {fileID: 0}
+    generation:
+      generatorVersion: 1
+      width: 19
+      height: 15
+      seed: 12738
+      coinCount: 12
+      extraConnections: 2
+    coins:
+      mode: 0
+  - id: maze-v2-corners
+    title: Kayıp Köşeler
+    source: 1
+    map: {fileID: 0}
+    generation:
+      generatorVersion: 1
+      width: 19
+      height: 15
+      seed: 13576
+      coinCount: 14
+      extraConnections: 3
+    coins:
+      mode: 0
+  - id: timed-v2-rush
+    title: Hızlı Hazine
+    source: 1
+    map: {fileID: 0}
+    generation:
+      generatorVersion: 1
+      width: 17
+      height: 15
+      seed: 14706
+      coinCount: 16
+      extraConnections: 2
+    coins:
+      mode: 1
+      seed: 9004
+      totalCoins: 14
+      maxActive: 4
+      initialDelay: 2
+      spawnInterval: 5
+      lifetime: 28
+      warningSeconds: 5
+  - id: maze-v2-bend
+    title: Uzun Dönemeç
+    source: 1
+    map: {fileID: 0}
+    generation:
+      generatorVersion: 1
+      width: 21
+      height: 15
+      seed: 15896
+      coinCount: 14
+      extraConnections: 2
+    coins:
+      mode: 0
+  - id: maze-v2-silent
+    title: Sessiz Labirent
+    source: 1
+    map: {fileID: 0}
+    generation:
+      generatorVersion: 1
+      width: 21
+      height: 17
+      seed: 17147
+      coinCount: 16
+      extraConnections: 2
+    coins:
+      mode: 0
+  - id: timed-v2-clock
+    title: Saat Kulesi
+    source: 1
+    map: {fileID: 0}
+    generation:
+      generatorVersion: 1
+      width: 19
+      height: 17
+      seed: 18193
+      coinCount: 18
+      extraConnections: 3
+    coins:
+      mode: 1
+      seed: 9105
+      totalCoins: 16
+      maxActive: 4
+      initialDelay: 2
+      spawnInterval: 5
+      lifetime: 30
+      warningSeconds: 5
+  - id: maze-v2-great
+    title: Büyük Kıvrım
+    source: 1
+    map: {fileID: 0}
+    generation:
+      generatorVersion: 1
+      width: 23
+      height: 17
+      seed: 19220
+      coinCount: 16
+      extraConnections: 2
+    coins:
+      mode: 0
+  - id: maze-v2-master
+    title: Usta Labirenti
+    source: 1
+    map: {fileID: 0}
+    generation:
+      generatorVersion: 1
+      width: 25
+      height: 19
+      seed: 20163
+      coinCount: 18
+      extraConnections: 2
+    coins:
+      mode: 0
+  - id: timed-v2-final
+    title: Son Hazine
+    source: 1
+    map: {fileID: 0}
+    generation:
+      generatorVersion: 1
+      width: 25
+      height: 19
+      seed: 21518
+      coinCount: 20
+      extraConnections: 3
+    coins:
+      mode: 1
+      seed: 9206
+      totalCoins: 20
+      maxActive: 5
+      initialDelay: 2
+      spawnInterval: 4.5
+      lifetime: 32
+      warningSeconds: 5

@@ -17,3 +17,15 @@
 *.svd
 *.apk
 *.aab
+
+# Android signing secrets: never commit
+*.keystore
+*.jks
+key.properties
+keystore.properties
+*.pepk
+# Build outputs / local tools
+/Builds/
+*.apks
+*.idsig
+/[Mm]emoryCaptures/

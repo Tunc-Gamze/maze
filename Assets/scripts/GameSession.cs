@@ -53,6 +53,7 @@ namespace RunnerGame
             if (!Input.GetKeyDown(KeyCode.Escape)) return;
             if (State == SessionState.Playing) Pause();
             else if (State == SessionState.Paused) Resume();
+            else if (State == SessionState.Won || State == SessionState.Error) SceneNavigator.Menu();
         }
 
         public void Pause()

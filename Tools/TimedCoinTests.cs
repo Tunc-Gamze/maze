@@ -131,15 +131,18 @@ internal static class TimedCoinTests
 
         // Real campaign settings, not just test fixtures. Preserve previous six score contexts.
         string[] parts = Regex.Split(File.ReadAllText(Path.Combine(levelDirectory, "GameConfig.asset")), @"(?m)^  - id: ");
-        Check(parts.Length == 9, "Expected eight campaign levels");
+        Check(parts.Length == 21, "Expected twenty campaign levels");
         string[] oldIds = { "first-steps", "crossroads", "long-way", "maze-v1-forest", "maze-v1-crossing", "maze-v1-depths" };
         for (int i = 1; i <= 6; i++)
         {
             Check(parts[i].StartsWith(oldIds[i - 1] + "\n") || parts[i].StartsWith(oldIds[i - 1] + "\r\n"), "Previous level ID changed");
             Check(Number(parts[i], "mode") == 0, "Previous score context changed to timed coins");
         }
-        for (int i = 7; i <= 8; i++)
+        int timedLevels = 0;
+        for (int i = 7; i < parts.Length; i++)
         {
+            if (Number(parts[i].Split(new[] { "    coins:" }, StringSplitOptions.None)[1], "mode") != 1) continue;
+            timedLevels++;
             string generation = parts[i].Split(new[] { "    coins:" }, StringSplitOptions.None)[0];
             string coinData = parts[i].Split(new[] { "    coins:" }, StringSplitOptions.None)[1];
             var layout = MazeGenerator.Generate(new MazeGenerationSettings {
@@ -164,6 +167,7 @@ internal static class TimedCoinTests
             Check(idle.Expired == timed.totalCoins && idle.Pending == 0, "Campaign idle cycle not finite");
             Console.WriteLine("M8 campaign level " + i + ": budget " + timed.totalCoins + ", max active " + timed.maxActive + ", lifetime " + timed.lifetime + "s");
         }
+        Check(timedLevels == 6, "Expected six timed campaign levels");
         Console.WriteLine("M8: " + checks + " timed coin data checks passed. No Unity runtime tested.");
     }
 }

@@ -45,11 +45,5 @@ namespace RunnerGame
             horizontal = Vector3.ClampMagnitude(horizontal, maxSpeed);
             body.velocity = new Vector3(horizontal.x, body.velocity.y, horizontal.z);
         }
-
-        private void OnTriggerEnter(Collider other)
-        {
-            // Legacy scenes keep a goal signal until the session system is installed.
-            if (other.CompareTag("Finish")) Debug.Log("Goal reached.", this);
-        }
     }
 }

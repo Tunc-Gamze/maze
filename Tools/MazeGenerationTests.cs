@@ -137,15 +137,17 @@ internal static class MazeGenerationTests
 
         string config = File.ReadAllText(Path.Combine(levelDirectory, "GameConfig.asset"));
         string[] sections = Regex.Split(config, @"(?m)^  - id: ");
-        Check(sections.Length >= 7, "Expected the original six campaign levels");
+        Check(sections.Length == 21, "Expected twenty campaign levels");
         string[] originalIds = { "first-steps", "crossroads", "long-way" };
         for (int i = 0; i < 3; i++)
         {
             Check(sections[i + 1].StartsWith(originalIds[i] + "\n") || sections[i + 1].StartsWith(originalIds[i] + "\r\n"), "Existing level ID/order changed");
             Check(Number(sections[i + 1], "source") == 0, "Existing map source changed");
         }
-        int previousGoalDistance = 0;
-        for (int i = 4; i <= 6; i++)
+        // Every generated campaign level is audited. Static and timed levels each get
+        // strictly longer shortest paths so difficulty rises through the campaign.
+        int previousStatic = 0, previousTimed = 0, generated = 0;
+        for (int i = 4; i < sections.Length; i++)
         {
             string part = sections[i];
             Check(Number(part, "source") == 1, "New campaign level is not generated");
@@ -155,11 +157,14 @@ internal static class MazeGenerationTests
                 coinCount = Number(part, "coinCount"), extraConnections = Number(part, "extraConnections")
             };
             int length = Audit(MazeGenerator.Generate(settings), settings);
-            Check(length > previousGoalDistance, "Curated generated campaign paths should increase in length");
-            previousGoalDistance = length;
-            Console.WriteLine("Campaign level " + i + ": " + settings.width + "x" + settings.height +
+            bool timed = Number(part.Split(new[] { "    coins:" }, StringSplitOptions.None)[1], "mode") == 1;
+            Check(length > (timed ? previousTimed : previousStatic), "Curated generated campaign paths should increase in length");
+            if (timed) previousTimed = length; else previousStatic = length;
+            generated++;
+            Console.WriteLine("Campaign level " + i + (timed ? " (timed)" : "") + ": " + settings.width + "x" + settings.height +
                 ", seed " + settings.seed + ", shortest goal path " + length + " tiles, coins " + settings.coinCount);
         }
+        Check(generated == 17, "Expected 17 generated campaign levels");
 
         var golden = new MazeGenerationSettings { width = 9, height = 9, seed = 2026, coinCount = 5, extraConnections = 2 };
         using (SHA256 hash = SHA256.Create())
