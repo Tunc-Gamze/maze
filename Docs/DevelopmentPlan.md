@@ -89,3 +89,7 @@ M9 baslatilmadi.
 
 Bu bolum M1 tarihcesidir. Yeni oyun akisinin durumu Milestones2-6.md
 dosyasindadir. Yayin kabul testleri henuz yapilmamistir.
+
+## Play Store hazirligi (11.11.2026)
+Unity 6000.3.28f1 LTS, targetSdk 36, 20 bolum, imzalama ve magaza dokumanlari:
+[RELEASE_REPORT.md](RELEASE_REPORT.md), [PLAY_CONSOLE_ADIMLARI.md](PLAY_CONSOLE_ADIMLARI.md).

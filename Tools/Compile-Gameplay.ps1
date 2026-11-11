@@ -1,6 +1,6 @@
 param([string]$Milestone = 'Current')
 $ErrorActionPreference = 'Stop'
-$unityData = 'C:\Program Files\Unity\Hub\Editor\2021.3.16f1\Editor\Data'
+$unityData = 'C:\Program Files\Unity\Hub\Editor\6000.3.28f1\Editor\Data'
 $outDir = Join-Path $PSScriptRoot "../Temp/Validation/$Milestone"
 New-Item -ItemType Directory -Force $outDir | Out-Null
 $compileArgs = @("$unityData\MonoBleedingEdge\lib\mono\4.5\csc.exe", '/nologo', '/target:library', "/out:$outDir/Gameplay.dll")

@@ -115,7 +115,6 @@ MonoBehaviour:
       spawnInterval: 5
       lifetime: 26
       warningSeconds: 5
-
   - id: maze-v2-stone
     title: Taş Koridorlar
     source: 1

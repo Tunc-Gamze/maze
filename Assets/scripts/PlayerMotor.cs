@@ -30,7 +30,7 @@ namespace RunnerGame
 
         public void Stop()
         {
-            body.velocity = Vector3.zero;
+            body.linearVelocity = Vector3.zero;
             body.angularVelocity = Vector3.zero;
         }
 
@@ -39,11 +39,11 @@ namespace RunnerGame
             if (!canMove || controls.IsCalibrating) { Stop(); return; }
             Vector2 input = controls.Movement;
             Vector3 target = new Vector3(input.x, 0f, input.y) * maxSpeed;
-            Vector3 horizontal = new Vector3(body.velocity.x, 0f, body.velocity.z);
+            Vector3 horizontal = new Vector3(body.linearVelocity.x, 0f, body.linearVelocity.z);
             horizontal = Vector3.MoveTowards(horizontal, target,
                 (input.sqrMagnitude < 0.001f ? braking : acceleration) * Time.fixedDeltaTime);
             horizontal = Vector3.ClampMagnitude(horizontal, maxSpeed);
-            body.velocity = new Vector3(horizontal.x, body.velocity.y, horizontal.z);
+            body.linearVelocity = new Vector3(horizontal.x, body.linearVelocity.y, horizontal.z);
         }
     }
 }

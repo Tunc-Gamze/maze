@@ -18,7 +18,7 @@ namespace RunnerGame
             scaler.uiScaleMode = CanvasScaler.ScaleMode.ScaleWithScreenSize;
             scaler.referenceResolution = new Vector2(1280f, 720f);
             scaler.matchWidthOrHeight = 1f;
-            if (Object.FindObjectOfType<EventSystem>() == null)
+            if (Object.FindAnyObjectByType<EventSystem>() == null)
                 new GameObject("Event System", typeof(EventSystem), typeof(StandaloneInputModule));
             RectTransform safe = Rect("Safe Area", root.transform);
             safe.gameObject.AddComponent<SafeArea>();

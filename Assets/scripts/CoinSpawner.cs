@@ -58,7 +58,11 @@ namespace RunnerGame
             coin.transform.position = builder.Position(cell, map, 0.35f);
             coin.transform.localScale = Vector3.one * 0.36f;
             coin.GetComponent<Renderer>().sharedMaterial = config.coinMaterial;
-            coin.GetComponent<SphereCollider>().isTrigger = true;
+            SphereCollider pickup = coin.GetComponent<SphereCollider>();
+            pickup.isTrigger = true;
+            // 0.5 world-unit pickup radius: a ball hugging a corridor wall (0.45 off-centre)
+            // still collects the coin, while coins behind a wall cell stay out of reach.
+            pickup.radius = 0.5f / coin.transform.localScale.x;
             Coin view = coin.AddComponent<Coin>();
             view.Initialize(session, id);
             views.Add(id, view);

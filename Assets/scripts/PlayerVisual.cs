@@ -13,7 +13,7 @@ namespace RunnerGame
         private void LateUpdate()
         {
             if (body == null) return;
-            Vector3 direction = body.velocity;
+            Vector3 direction = body.linearVelocity;
             direction.y = 0f;
             if (direction.sqrMagnitude < 0.01f) return;
             transform.rotation = Quaternion.RotateTowards(transform.rotation,
