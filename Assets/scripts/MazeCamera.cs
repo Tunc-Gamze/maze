@@ -18,7 +18,8 @@ namespace RunnerGame
             view.orthographic = true;
             view.nearClipPlane = 0.1f;
             view.farClipPlane = 100f;
-            transform.rotation = Quaternion.Euler(65f, 0f, 0f);
+            // Nearly top-down, like looking at a handheld maze toy: walls cannot hide the ball.
+            transform.rotation = Quaternion.Euler(80f, 0f, 0f);
             transform.position = bounds.center - transform.forward * 30f;
             Fit();
         }

@@ -19,9 +19,19 @@ namespace RunnerGame
             for (int y = 0; y < map.Height; y++)
             for (int x = 0; x < map.Width; x++)
                 if (map.IsWall(x, y))
-                    Block("Wall " + x + "," + y, Position(new Cell(x, y), map, 0.6f),
-                        new Vector3(CellSize, 1.2f, CellSize), config.wallMaterial);
+                {
+                    // Low, toy-like walls (as tall as the ball) so the near top-down camera
+                    // never hides the ball behind a wall.
+                    GameObject wall = Block("Wall " + x + "," + y, Position(new Cell(x, y), map, WallHeight * 0.5f),
+                        new Vector3(CellSize, WallHeight, CellSize), config.wallMaterial);
+                    // Invisible extra collider height: a hard bounce can never hop the ball over a wall.
+                    BoxCollider box = wall.GetComponent<BoxCollider>();
+                    box.size = new Vector3(1f, 2f, 1f);
+                    box.center = new Vector3(0f, 0.5f, 0f);
+                }
         }
+
+        private const float WallHeight = 0.6f;
 
         private GameObject Block(string label, Vector3 position, Vector3 scale, Material material)
         {
