@@ -6,9 +6,9 @@ namespace RunnerGame
     [DisallowMultipleComponent]
     public sealed class PlayerMotor : MonoBehaviour
     {
-        [Min(0.1f)] [SerializeField] private float maxSpeed = 2.8f;
-        [Min(0.1f)] [SerializeField] private float acceleration = 14f;
-        [Min(0.1f)] [SerializeField] private float braking = 20f;
+        [Min(0.1f)] [SerializeField] private float maxSpeed = 5.5f;
+        [Min(0.1f)] [SerializeField] private float acceleration = 9f;
+        [Min(0.1f)] [SerializeField] private float braking = 5f;
         private Rigidbody body;
         private PlayerInput controls;
         private bool canMove = true;
