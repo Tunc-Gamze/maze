@@ -42,18 +42,18 @@ namespace RunnerGame
                     input.UsesTilt ? "Rahat tutuş için yeniden kalibre edebilirsiniz." : "Klavye kontrolü etkin.";
             status.text = input.IsCalibrating ? "Kalibrasyon: telefonu rahat konumda sabit tutun…" :
                 input.SensorUnavailable ? "Eğim sensörü bulunamadı. Bu cihazda tilt kontrolü kullanılamıyor." :
-                input.UsesTilt ? "Telefonu eğerek yeşil hedefe ulaşın. Coinler isteğe bağlıdır." :
+                input.UsesTilt ? "Telefonu eğerek bilyeyi parlayan hedefe götür. Mücevherler isteğe bağlı." :
                 "WASD / ok tuşları: hareket   •   Esc: duraklat   •   C: kalibrasyon";
             if (session.Coins != null && session.Coins.IsTimed && !input.IsCalibrating && !input.SensorUnavailable)
                 status.text = (input.UsesTilt ? "Telefonu eğ" : "WASD / oklar • Esc: duraklat") +
-                    " • Coinler isteğe bağlı • Yanıp sönen coin kaybolmak üzere";
+                    " • Mücevherler isteğe bağlı • Yanıp sönen mücevher kaybolmak üzere";
         }
 
         public void HideDialog() => overlay.gameObject.SetActive(false);
 
         public void RefreshHUD()
         {
-            hud.text = "Bölüm " + (session.LevelIndex + 1) + " · " + LevelTheme.For(session.LevelIndex).Name + "   •   Coin " + session.Score.Coins +
+            hud.text = "Bölüm " + (session.LevelIndex + 1) + " · " + LevelTheme.For(session.LevelIndex).Name + "   •   Mücevher " + session.Score.Coins +
                 "/" + session.Score.Available + "   •   Skor " + session.Score.Score;
             if (session.Coins == null || !session.Coins.IsTimed) return;
             TimedCoinCycle cycle = session.Coins.Cycle;
@@ -89,7 +89,7 @@ namespace RunnerGame
         {
             BeginDialog("Hedefe ulaştın!");
             UIFactory.Label(card, "Bölüm " + (session.LevelIndex + 1) + " tamamlandı.");
-            UIFactory.Label(card, "Coin: " + session.Score.Coins + "/" + session.Score.Available +
+            UIFactory.Label(card, "Mücevher: " + session.Score.Coins + "/" + session.Score.Available +
                 "   •   Skor: " + session.Score.Score, 28, 52f);
             if (session.Coins.IsTimed)
                 UIFactory.Label(card, "Süresi dolan: " + session.Coins.Cycle.Expired +

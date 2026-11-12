@@ -19,7 +19,7 @@ namespace RunnerGame
             UIFactory.Anchor(card, new Vector2(0.2f, 0.08f), new Vector2(0.8f, 0.92f));
             UIFactory.Vertical(card, 8f);
             UIFactory.Label(card, "TILT MAZE", 52, 70f);
-            UIFactory.Label(card, "Yolunu bul. Coinleri topla. Hedefe ulaş.", 25, 52f);
+            UIFactory.Label(card, "Yolunu bul. Mücevherleri topla. Hedefe ulaş.", 25, 52f);
             try
             {
                 if (config == null) throw new InvalidOperationException("GameConfig reference is missing.");

@@ -17,8 +17,10 @@ namespace RunnerGame
             Builder.transform.SetParent(transform, false);
             LevelTheme theme = LevelTheme.For(index);
             Builder.Build(Layout, config, theme);
-            Spawn = Builder.Position(Layout.Start, Layout);
+            Spawn = Builder.Position(Layout.Start, Layout, 0.45f); // resting height of the larger marble
             Player = Instantiate(config.playerPrefab, Spawn, Quaternion.identity).GetComponent<PlayerMotor>();
+            PlayerVisual visual = Player.GetComponentInChildren<PlayerVisual>();
+            if (visual != null) visual.ApplyTheme(theme);
             Player.gameObject.AddComponent<PlayerRespawn>().Initialize(session, Builder.Bounds);
             Coins = gameObject.AddComponent<CoinSpawner>();
             Coins.Spawn(Layout, Builder, config, session, config.levels[index].coins);
@@ -27,7 +29,9 @@ namespace RunnerGame
             goal.name = "Goal";
             goal.transform.position = Builder.Position(Layout.Goal, Layout, 0.15f);
             goal.transform.localScale = new Vector3(0.85f, 0.15f, 0.85f);
-            goal.GetComponent<Renderer>().sharedMaterial = config.goalMaterial;
+            Material goalGlow = LevelTheme.Glowing(config.goalMaterial, theme.Marble, 0.6f);
+            goal.GetComponent<Renderer>().sharedMaterial = goalGlow;
+            goal.AddComponent<GoalBeacon>().Initialize(goalGlow, theme.Marble);
             // A separate trigger volume extends above the visible goal pad.
             Collider original = goal.GetComponent<Collider>();
             original.enabled = false;

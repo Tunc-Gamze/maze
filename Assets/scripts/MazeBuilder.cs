@@ -36,7 +36,7 @@ namespace RunnerGame
                 }
         }
 
-        private const float WallHeight = 0.6f;
+        private const float WallHeight = 0.7f;
 
         // Runtime materials/textures are not freed with the scene: release them explicitly.
         private void OnDestroy()
