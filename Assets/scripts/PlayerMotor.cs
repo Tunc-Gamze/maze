@@ -8,9 +8,9 @@ namespace RunnerGame
     [DisallowMultipleComponent]
     public sealed class PlayerMotor : MonoBehaviour
     {
-        [Min(0.1f)] [SerializeField] private float maxSpeed = 7.5f;
+        [Min(0.1f)] [SerializeField] private float maxSpeed = 11f;
         [Tooltip("Acceleration at full tilt (units/s²).")]
-        [Min(0.1f)] [SerializeField] private float tiltAcceleration = 18f;
+        [Min(0.1f)] [SerializeField] private float tiltAcceleration = 28f;
         [Tooltip("Rolling resistance while tilted (1/s).")]
         [Min(0f)] [SerializeField] private float rollingDrag = 0.8f;
         [Tooltip("Extra slowdown when the phone is held level (1/s).")]

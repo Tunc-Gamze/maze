@@ -114,8 +114,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7db31e7597e38fd408c1d5019c30b81b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  maxSpeed: 7.5
-  tiltAcceleration: 18
+  maxSpeed: 11
+  tiltAcceleration: 28
   rollingDrag: 0.8
   levelDrag: 2.5
   wallBounce: 0.3
