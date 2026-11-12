@@ -53,7 +53,7 @@ namespace RunnerGame
 
         public void RefreshHUD()
         {
-            hud.text = "Bölüm " + (session.LevelIndex + 1) + "   •   Coin " + session.Score.Coins +
+            hud.text = "Bölüm " + (session.LevelIndex + 1) + " · " + LevelTheme.For(session.LevelIndex).Name + "   •   Coin " + session.Score.Coins +
                 "/" + session.Score.Available + "   •   Skor " + session.Score.Score;
             if (session.Coins == null || !session.Coins.IsTimed) return;
             TimedCoinCycle cycle = session.Coins.Cycle;

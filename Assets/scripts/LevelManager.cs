@@ -15,7 +15,8 @@ namespace RunnerGame
             Layout = config.levels[index].CreateLayout();
             Builder = new GameObject("Maze").AddComponent<MazeBuilder>();
             Builder.transform.SetParent(transform, false);
-            Builder.Build(Layout, config);
+            LevelTheme theme = LevelTheme.For(index);
+            Builder.Build(Layout, config, theme);
             Spawn = Builder.Position(Layout.Start, Layout);
             Player = Instantiate(config.playerPrefab, Spawn, Quaternion.identity).GetComponent<PlayerMotor>();
             Player.gameObject.AddComponent<PlayerRespawn>().Initialize(session, Builder.Bounds);
@@ -43,7 +44,7 @@ namespace RunnerGame
             view.tag = "MainCamera";
             var camera = view.GetComponent<Camera>();
             camera.clearFlags = CameraClearFlags.SolidColor;
-            camera.backgroundColor = new Color(0.035f, 0.055f, 0.09f);
+            camera.backgroundColor = theme.Background;
             view.GetComponent<MazeCamera>().Configure(Builder.Bounds);
             var light = new GameObject("Sun").AddComponent<Light>();
             light.type = LightType.Directional;
