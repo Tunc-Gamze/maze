@@ -1,6 +1,6 @@
 # Store kaydı metinleri — Tilt Maze: Eğ ve Bul
 
-Paket adı: `com.tuncgames.tiltmaze` · Sürüm: 1.0.0 (versionCode 1)
+Paket adı: `com.tunhub.tiltmaze` · Sürüm: 1.0.0 (versionCode 1)
 Kategori önerisi: **Oyun → Bulmaca** (alternatif: Arcade) · Etiketler: labirent, eğme, tek oyunculu, çevrimdışı
 
 ## Uygulama adı (en fazla 30 karakter)
@@ -10,20 +10,21 @@ Kategori önerisi: **Oyun → Bulmaca** (alternatif: Arcade) · Etiketler: labir
 Telefondaki simge altındaki ad kısa tutuldu: **Tilt Maze**.
 
 ## Kısa açıklama (en fazla 80 karakter)
-- TR (72): Telefonunu eğ, topu labirentte yönlendir, coinleri topla ve hedefe ulaş!
-- EN (79): Tilt your phone, roll the ball through 20 mazes, grab coins and reach the goal!
+- TR (79): Telefonunu eğ, cam bilyeyi labirentte yuvarla, mücevherleri topla, hedefe ulaş!
+- EN (78): Tilt your phone, roll the glass marble through 20 mazes and grab glowing gems!
 
-## Uzun açıklama — Türkçe (taslak)
+## Uzun açıklama — Türkçe
 
-Telefonunu eğ, topu yönlendir, çıkışı bul!
+Telefonunu eğ, cam bilyeyi yuvarla, parlayan hedefe ulaştır!
 
-Tilt Maze, telefonunun eğim sensörüyle oynanan sakin ama zorlayıcı bir labirent oyunu. Ekrana dokunmana gerek yok: telefonu hafifçe eğerek topu duvarların arasından geçir ve yeşil hedefe ulaştır.
+Tilt Maze, çocukluğumuzdaki el labirenti oyuncaklarından ilham alan, telefonun eğim sensörüyle oynanan bir labirent oyunu. Ekrana dokunmana gerek yok: telefonu eğdikçe bilye hızlanır, duvarlardan kayar ve seker. Onu kendi renginde parlayan hedefe götür.
 
 **Öne çıkanlar**
-• 20 el yapımı ve özenle seçilmiş labirent; her bölüm bir öncekinden daha uzun ve karmaşık
-• Zamanlı coin bölümleri: kaybolmadan önce yanıp sönen coinleri yakalamak için acele et
-• Coinler isteğe bağlı: sadece hedefe ulaşmak da yeterli, en yüksek skoru kovalamak da senin elinde
-• Kendi tutuşuna göre kalibrasyon ve ayarlanabilir hassasiyet
+• 20 özenle seçilmiş labirent; her bölüm bir öncekinden daha uzun ve karmaşık
+• 5 farklı malzeme teması: ahşap, taş, pirinç, buz ve yeşim; her temada bilye ve mücevher renkleri de değişir
+• Zamanlı mücevher bölümleri: kaybolmadan önce yanıp sönen mücevherleri yakalamak için acele et
+• Mücevherler isteğe bağlı: sadece hedefe ulaşmak da yeterli, en yüksek skoru kovalamak da senin elinde
+• Gerçekçi bilye fiziği, kendi tutuşuna göre kalibrasyon ve ayarlanabilir hassasiyet
 • İlerlemen ve en iyi skorların cihazında otomatik kaydedilir
 • İnternet gerekmez, reklam yok, hiçbir kişisel veri toplanmaz
 
@@ -31,25 +32,29 @@ Oyunu duraklatmak için ekrandaki "Duraklat" düğmesini ya da geri tuşunu kull
 
 Not: Oyun eğim (ivmeölçer) sensörü gerektirir.
 
-## Long description — English (draft)
+## Long description — English
 
-Tilt your phone, roll the ball, find the way out!
+Tilt your phone, roll the glass marble, bring it home to the glowing goal!
 
-Tilt Maze is a calm yet challenging maze game controlled entirely with your phone's motion sensor. No tapping needed: gently tilt your phone to guide the ball between the walls and reach the green goal.
+Inspired by the handheld maze toys of our childhood, Tilt Maze is played entirely with your phone's motion sensor. No tapping needed: tilt the phone and the marble speeds up, slides along the walls and bounces off them. Guide it to the goal glowing in its own colour.
 
 **Highlights**
 • 20 hand-picked mazes, each longer and trickier than the last
-• Timed coin levels: grab blinking coins before they disappear
-• Coins are optional: just reach the goal, or chase the best score
-• Calibrate for your own grip and adjust the tilt sensitivity
+• 5 material themes: wood, stone, brass, ice and jade, each with its own marble and gem colours
+• Timed gem levels: grab blinking gems before they disappear
+• Gems are optional: just reach the goal, or chase the best score
+• Realistic marble physics, calibration for your own grip and adjustable tilt sensitivity
 • Your progress and best scores are saved on your device
 • Works offline, no ads, no personal data collected
 
 Pause any time with the on-screen "Pause" button or the back button. The game pauses automatically when you leave it.
 
-Note: an accelerometer (tilt sensor) is required.
+Note: an accelerometer (tilt sensor) is required. The game is currently in Turkish.
 
-> Oyun arayüzü şu an yalnızca Türkçe. İngilizce mağaza kaydını yayınlamadan önce oyuna İngilizce dil desteği eklemeniz önerilir; aksi halde İngilizce açıklamaya "The game is currently in Turkish." cümlesini ekleyin.
+## Gizlilik politikası URL'si
+https://tunc-gamze.github.io/tungame-privacy/tilt-maze/
+
+> Oyun arayüzü şu an yalnızca Türkçe; İngilizce açıklamaya bu yüzden "The game is currently in Turkish." cümlesi eklendi.
 
 ## Grafik varlıkları
 

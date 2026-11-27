@@ -4,8 +4,8 @@ apply from: '../shared/keepUnitySymbols.gradle'
 apply from: '../shared/common.gradle'
 
 // Upload-key signing: secrets live OUTSIDE the repo in key.properties (see Docs/IMZALAMA.md).
-// Path: TILTMAZE_KEY_PROPERTIES env var, or ~/.tuncgames-keys/tiltmaze/key.properties
-def keyPropertiesFile = file(System.getenv('TILTMAZE_KEY_PROPERTIES') ?: "${System.getProperty('user.home')}/.tuncgames-keys/tiltmaze/key.properties")
+// Path: TILTMAZE_KEY_PROPERTIES env var, or ~/.android-keys/tilt-maze/key.properties
+def keyPropertiesFile = file(System.getenv('TILTMAZE_KEY_PROPERTIES') ?: "${System.getProperty('user.home')}/.android-keys/tilt-maze/key.properties")
 def keyProperties = new Properties()
 def hasUploadKey = keyPropertiesFile.exists()
 if (hasUploadKey) {

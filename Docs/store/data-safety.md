@@ -9,7 +9,7 @@ Dayanak: release AAB'nin manifest'i (`bundletool dump manifest`) ve kod inceleme
 |---|---|
 | Uygulamanız gerekli kullanıcı verisi türlerinden herhangi birini topluyor veya paylaşıyor mu? | **Hayır** |
 | (Hayır dendiğinde form burada biter) | — |
-| Gizlilik politikası URL'si | Yayınladığınız `privacy-policy.md` sayfasının adresi |
+| Gizlilik politikası URL'si | https://tunc-gamze.github.io/tungame-privacy/tilt-maze/ |
 
 Neden "Hayır": Google'ın tanımına göre "toplama", verinin cihazdan dışarı aktarılmasıdır. Oyun ilerlemesi yalnızca cihazda kalır ve uygulamanın internet izni bile yoktur. Sensör verisi cihazda anlık işlenip atılır.
 

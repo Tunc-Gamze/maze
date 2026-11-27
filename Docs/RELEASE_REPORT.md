@@ -6,7 +6,7 @@ Tarih: 11 Kasım 2026 · Dal: `release/play-prep` · Test cihazı: Pixel 6 AVD (
 | Alan | Değişiklik |
 |---|---|
 | Motor | Unity 2021.3.16f1 → **Unity 6000.3.28f1 (6.3 LTS)**. Eski sürüm targetSdk 36 hedefleyemiyordu, 16 KB sayfa boyutunu desteklemiyordu ve CVE-2025-59489 güvenlik açığından etkileniyordu. API güncelleyici `Rigidbody.velocity` çağrılarını `linearVelocity` olarak değiştirdi. |
-| Kimlik | applicationId `com.tuncgames.tiltmaze`, şirket `TuncGames`, simge altındaki ad `Tilt Maze`, versionName `1.0.0`, versionCode `1` |
+| Kimlik | applicationId `com.tunhub.tiltmaze`, şirket `TunHub`, simge altındaki ad `Tilt Maze`, versionName `1.0.0`, versionCode `1` |
 | SDK | minSdk **25** (Android 7.1, Unity 6.3'ün desteklediği en düşük seviye), targetSdk/compileSdk **36** (31 Ağustos 2026'dan beri Play'de zorunlu) |
 | Derleme | IL2CPP; ARMv7 + ARM64 + x86_64 (Chromebook'lar için). R8 kod küçültme ve `shrinkResources` açık, mapping dosyası üretiliyor. Managed stripping: Low. |
 | İmzalama | `launcherTemplate.gradle`, repo dışındaki `key.properties` dosyasını okuyor. Dosya yoksa build debug anahtarıyla imzalanır ve uyarı yazılır (bkz. `Docs/IMZALAMA.md`). |
