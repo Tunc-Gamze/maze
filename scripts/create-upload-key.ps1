@@ -49,7 +49,7 @@ if ($plain -match '[^\x20-\x7E]' -or $plain.Contains('\')) {
 }
 
 @(
-  "storeFile=$($keystore -replace '\', '/')"
+  "storeFile=$($keystore.Replace([char]92, [char]47))"
   "storePassword=$plain"
   "keyAlias=$alias"
   "keyPassword=$plain"
