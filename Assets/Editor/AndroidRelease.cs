@@ -13,7 +13,7 @@ namespace RunnerGame.EditorTools
     // Batch mode: Unity.exe -batchmode -quit -projectPath . -executeMethod RunnerGame.EditorTools.AndroidRelease.BuildReleaseBundle
     public static class AndroidRelease
     {
-        public const string ApplicationId = "com.tunhub.tiltmaze";
+        public const string ApplicationId = "com.tungame.tiltmaze";
         public const string ProductName = "Tilt Maze";
         public const string CompanyName = "TunHub";
         public const string VersionName = "1.0.0";

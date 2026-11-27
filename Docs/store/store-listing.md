@@ -1,6 +1,6 @@
 # Store kaydı metinleri — Tilt Maze: Eğ ve Bul
 
-Paket adı: `com.tunhub.tiltmaze` · Sürüm: 1.0.0 (versionCode 1)
+Paket adı: `com.tungame.tiltmaze` · Sürüm: 1.0.0 (versionCode 1)
 Kategori önerisi: **Oyun → Bulmaca** (alternatif: Arcade) · Etiketler: labirent, eğme, tek oyunculu, çevrimdışı
 
 ## Uygulama adı (en fazla 30 karakter)

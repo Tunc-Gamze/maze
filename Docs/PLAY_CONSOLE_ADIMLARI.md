@@ -16,7 +16,7 @@ Bu rehber, 4 oyunun tamamı hazır olduğunda hesabı açıp yayınlamak için y
 3. Tek seferlik **25 USD** kayıt ücretini ödeyin. 18 yaşından büyük olmanız gerekir.
 4. Kimlik doğrulama: yasal ad ve adres (Google Payments profili), resmi kimlik. İletişim e-postası ve telefon tek kullanımlık kodla doğrulanır.
 5. **Android cihaz doğrulaması:** Kişisel hesaplar, yayınlamadan önce Play Console mobil uygulamasıyla bir Android cihaza erişimlerini doğrulamalıdır.
-6. **Android geliştirici doğrulaması (2026):** 30 Eylül 2026'dan itibaren tüm paket adlarının hesaba kayıtlı olması gerekiyor. Play Console sizi yönlendirir; `com.tunhub.tiltmaze` ve diğer oyunların paket adlarını kaydedin.
+6. **Android geliştirici doğrulaması (2026):** 30 Eylül 2026'dan itibaren tüm paket adlarının hesaba kayıtlı olması gerekiyor. Play Console sizi yönlendirir; `com.tungame.tiltmaze` ve diğer oyunların paket adlarını kaydedin.
 
 Kaynaklar: [Hesap için gereken bilgiler](https://support.google.com/googleplay/android-developer/answer/13628312?hl=en) · [Paket adı kaydı](https://support.google.com/googleplay/android-developer/answer/16984799?hl=en)
 

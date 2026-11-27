@@ -172,7 +172,7 @@ PlayerSettings:
   androidMaxAspectRatio: 2.1
   androidMinAspectRatio: 1
   applicationIdentifier:
-    Android: com.tunhub.tiltmaze
+    Android: com.tungame.tiltmaze
   buildNumber:
     Standalone: 0
     VisionOS: 0
